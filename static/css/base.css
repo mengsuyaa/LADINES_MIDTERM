@@ -1,0 +1,57 @@
+    h1 {
+        color: #e36f9a; /* soft rose pink for headings */
+    }
+
+    .logo {
+        height: 200px;
+        width: auto;
+    }
+
+    header {
+        background-color: #f9c8d8; /* soft light pink background */
+        padding: 15px 30px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+
+    nav a {
+        color: #8b4b60; /* muted dark pink text */
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        position: relative;
+        transition: color 0.3s ease;
+    }
+
+    nav a::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+        width: 0;
+        height: 2px;
+        background-color: #e36f9a; /* medium rose underline */
+        transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+        color: #e36f9a; /* hover pink */
+    }
+
+    nav a:hover::after {
+        width: 100%;
+    }
+
+    /* For mobile screens */
+    @media (max-width: 600px) {
+        nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
